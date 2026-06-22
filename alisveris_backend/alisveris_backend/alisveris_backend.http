@@ -1,0 +1,6 @@
+@alisveris_backend_HostAddress = http://localhost:5182
+
+GET {{alisveris_backend_HostAddress}}/product/
+Accept: application/json
+
+###
